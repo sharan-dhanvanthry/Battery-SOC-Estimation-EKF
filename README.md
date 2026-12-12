@@ -97,5 +97,19 @@ The comparative study is planned and has not
 yet been implemented or validated.
 
 
+
 ## Contributors
-V. Sharan Dhanvanthry Sharma and Atla Durga Harsha Vardhan Reddy.
+
+This project was developed as a team project
+for the Systems Simulation Laboratory (ELE 3142)
+at Manipal Institute of Technology.
+
+| Contributor | GitHub Profile |
+|---|---|
+| V. Sharan Dhanvanthry Sharma | [GitHub](https://github.com/sharan-dhanvanthry) |
+| Atla Durga Harsha Vardhan Reddy | [GitHub](https://github.com/har-web-crypto) |
+
+Both contributors participated in the development
+of the battery state estimation and charging
+control simulation.
+
