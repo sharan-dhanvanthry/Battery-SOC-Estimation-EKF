@@ -70,5 +70,43 @@ These are archived report values, not independently rerun results. The CC interv
 - EKF SOC is monitored, not used as charger feedback.
 - No temperature, ageing or physical charger safety validation.
 
+
+## Planned Extension: KF vs EKF Performance Comparison
+
+A future extension of this project will investigate
+the performance of the conventional Kalman Filter
+(KF) and Extended Kalman Filter (EKF) for battery
+state-of-charge estimation.
+
+The comparative study will evaluate:
+
+- SOC estimation accuracy
+- Root Mean Square Error (RMSE)
+- Mean Absolute Error (MAE)
+- Maximum estimation error
+- Convergence time
+- Computational execution time
+- Sensitivity to sensor noise
+- Robustness against battery model mismatch
+- Performance under different charging profiles
+
+Both estimators will be evaluated under equivalent
+simulation conditions to ensure a fair comparison.
+
+### Current Status
+
+- [x] First-order Thevenin battery modelling
+- [x] Extended Kalman Filter implementation
+- [x] PI-based charging control
+- [x] EKF performance analysis
+- [ ] Conventional Kalman Filter implementation
+- [ ] KF vs EKF comparative analysis
+- [ ] Computational performance benchmarking
+- [ ] Model mismatch and robustness testing
+
+The comparative study is planned and has not
+yet been implemented or validated.
+
+
 ## Contributors
 V. Sharan Dhanvanthry Sharma and Atla Durga Harsha Vardhan Reddy.
