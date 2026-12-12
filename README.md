@@ -71,4 +71,4 @@ These are archived report values, not independently rerun results. The CC interv
 - No temperature, ageing or physical charger safety validation.
 
 ## Contributors
-V. Sharan Dhanvanthry Sharma and Atla Durga Harsha Vardhan Reddy. Original academic team project; individual responsibilities are not specified in the report.
+V. Sharan Dhanvanthry Sharma and Atla Durga Harsha Vardhan Reddy.
