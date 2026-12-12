@@ -93,17 +93,6 @@ The comparative study will evaluate:
 Both estimators will be evaluated under equivalent
 simulation conditions to ensure a fair comparison.
 
-### Current Status
-
-- [x] First-order Thevenin battery modelling
-- [x] Extended Kalman Filter implementation
-- [x] PI-based charging control
-- [x] EKF performance analysis
-- [ ] Conventional Kalman Filter implementation
-- [ ] KF vs EKF comparative analysis
-- [ ] Computational performance benchmarking
-- [ ] Model mismatch and robustness testing
-
 The comparative study is planned and has not
 yet been implemented or validated.
 
